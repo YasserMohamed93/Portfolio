@@ -1,0 +1,52 @@
+/* Look: "ice and ink". Ice-blue ground, deep ink text, one hot pink accent; at night the ink becomes the ground. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#dff1f7, #06222e);
+  --panel: light-dark(#ffffff, #0b2f3d);
+  --ink: light-dark(#06222e, #e6f4f8);
+  --mute: light-dark(#3d5a66, #9dbac5);
+  --line: light-dark(#b9dbe6, #1c4656);
+  --accent: light-dark(#d0105a, #ff5c93);
+  --accent-soft: light-dark(#ffe0ec, #3a1a2c);
+  --display: var(--font-display), "Space Grotesk", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-padding-top: 80px; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 var(--font-text), Inter, system-ui, sans-serif; overflow-x: clip; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { font-size: clamp(30px, 3.6vw, 44px); font-weight: 700; margin-bottom: 20px; }
+h3 { font-size: 20px; font-weight: 700; }
+p { margin: 0 0 12px; max-width: 68ch; }
+
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: max(5vw, 16px); }
+.band { padding-block: clamp(40px, 6vw, 88px); }
+.band.panel { background: var(--panel); }
+
+.site-head { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.site-head-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; min-height: 64px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font-family: var(--display); font-weight: 700; font-size: 18px; text-decoration: none; }
+.logo-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 9px; background: var(--ink); color: var(--bg); font-size: 14px; }
+.site-head nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.site-head nav a { text-decoration: none; padding: 10px 12px; border-radius: 8px; font-size: 15px; color: var(--mute); }
+.site-head nav a:hover { color: var(--ink); background: var(--panel); }
+
+.site-foot { border-top: 1px solid var(--line); color: var(--mute); font-size: 14px; }
+.site-foot-in { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-block: 24px; }
+.site-foot a { margin-left: 16px; }
+
+.btn { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 2px solid var(--ink); }
+.btn.solid { background: var(--ink); color: var(--bg); }
+.btn:hover { border-color: var(--accent); }
+.btn.solid:hover { background: var(--accent); color: #fff; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; list-style: none; }
+.tags li { font-size: 13px; padding: 3px 10px; border-radius: 99px; background: var(--bg); border: 1px solid var(--line); }
+
+@media (max-width: 600px) {
+  .site-head { position: static; }
+  .site-head nav a { padding: 10px 8px; }
+}

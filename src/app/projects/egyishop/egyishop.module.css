@@ -1,0 +1,87 @@
+/* This page wears EgyIShop's own brand: flag red, eagle gold and a papyrus ground. */
+.page {
+  --eg-bg: light-dark(#f6f1e2, #100d0b);
+  --eg-panel: light-dark(#fffdf7, #1a1613);
+  --eg-ink: light-dark(#1c1917, #f3eee3);
+  --eg-mute: light-dark(#5b524a, #b5aa9b);
+  --eg-red: light-dark(#ce1126, #f0505c);
+  --eg-gold: light-dark(#9a7600, #d9ab1f);
+  --eg-line: light-dark(#e3d8bf, #332c26);
+  --eg-soft: light-dark(#fbe9e9, #2a1518);
+  background: var(--eg-bg);
+  color: var(--eg-ink);
+}
+.page h2 { font-size: clamp(28px, 3.4vw, 40px); }
+.flag { height: 14px; background: linear-gradient(#ce1126 0 33%, #fff 33% 66%, #000 66%); }
+.top { padding-top: clamp(20px, 3vw, 36px); }
+.back { display: inline-block; margin-bottom: 20px; color: var(--eg-mute); text-decoration: none; font-weight: 600; padding-block: 10px; }
+.back:hover { color: var(--eg-red); }
+.topGrid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: end; }
+.brand { display: flex; align-items: center; gap: 18px; }
+.bag { width: clamp(64px, 8vw, 92px); height: auto; flex: none; }
+.mark { font-size: clamp(46px, 7vw, 76px); font-weight: 700; letter-spacing: -0.03em; line-height: 1; }
+.mark i { font-style: normal; color: var(--eg-red); }
+.ar { font-size: clamp(22px, 2.6vw, 30px); line-height: 1.3; color: var(--eg-gold); margin: 6px 0 0; font-weight: 600; }
+.lede { font-size: clamp(18px, 1.8vw, 21px); margin-top: 20px; max-width: 46ch; }
+.meta { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 18px 0 0; font-size: 15px; }
+.meta dt { color: var(--eg-mute); }
+.meta dd { margin: 0; font-weight: 600; }
+.figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5em, 1fr)); gap: 1px; background: var(--eg-line); border: 1px solid var(--eg-line); border-radius: 14px; overflow: hidden; }
+.figs div { background: var(--eg-panel); padding: 14px 16px; }
+.figs strong { display: block; font-family: var(--display); font-size: clamp(30px, 3.4vw, 40px); line-height: 1.1; color: var(--eg-red); }
+.figs span { font-size: 14px; color: var(--eg-mute); }
+.routebox { margin-top: clamp(24px, 3vw, 40px); background: var(--eg-panel); border: 1px solid var(--eg-line); border-radius: 20px; padding: 22px clamp(16px, 2.4vw, 30px) 18px; }
+.routebox h2 { font-size: 22px; margin-bottom: 2px; }
+.routebox > p { color: var(--eg-mute); font-size: 15px; }
+.notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 24px; border-top: 1px solid var(--eg-line); padding-top: 14px; font-size: 14px; color: var(--eg-mute); }
+.notes p { margin: 0; }
+.notes b { color: var(--eg-ink); }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(24px, 4vw, 56px); }
+.roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.card { background: var(--eg-panel); border: 1px solid var(--eg-line); border-radius: 16px; padding: 22px; }
+.card ul { margin: 10px 0 0; padding-left: 20px; }
+.card li { margin-bottom: 6px; }
+.card li::marker { color: var(--eg-red); }
+.card h3 { font-size: 19px; margin-bottom: 6px; }
+.cardText { font-size: 15px; color: var(--eg-mute); margin: 0; }
+.who { display: inline-block; font-size: 14px; font-weight: 600; color: var(--eg-red); background: var(--eg-soft); border-radius: 99px; padding: 2px 12px; margin-bottom: 10px; }
+.dark { background: light-dark(#1c1917, #1f1a16); color: #f3eee3; }
+.dark p { color: #cfc6b8; }
+.arch { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1.1fr) auto minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 22px; }
+.node { border: 1px solid #4a403a; border-radius: 14px; padding: 14px 16px; background: #26201c; }
+.node b { display: block; font-size: 17px; }
+.node span { font-size: 14px; color: #cfc6b8; }
+.hot { border-color: #f0505c; background: #3a1a1d; }
+.arr { color: #d9ab1f; font-size: 26px; font-weight: 800; text-align: center; }
+.stores { display: grid; gap: 10px; }
+.pipe { margin-top: 22px; border-top: 1px solid #4a403a; padding-top: 16px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 15px; background: var(--eg-panel); border: 1px solid var(--eg-line); }
+.table th, .table td { text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--eg-line); vertical-align: top; }
+.table th { font-weight: 600; color: var(--eg-mute); }
+.table tr:last-child td { border-bottom: 0; }
+.table td:first-child { font-weight: 600; white-space: nowrap; }
+.learn li { margin-bottom: 8px; }
+.close { border-top: 4px solid var(--eg-red); }
+.close p { font-size: 17px; }
+.site { color: var(--eg-red); font-weight: 700; text-decoration: none; border-bottom: 2px solid currentColor; }
+.foot { font-size: 14px !important; color: var(--eg-mute); margin-top: 18px; }
+
+@media (max-width: 900px) {
+  .topGrid { grid-template-columns: 1fr; align-items: start; }
+  .arch { grid-template-columns: 1fr; }
+  .arr { transform: rotate(90deg); line-height: 1; }
+  .roles, .grid3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .roles .card:last-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .two, .roles, .grid3, .notes { grid-template-columns: 1fr; }
+  .roles .card:last-child { grid-column: auto; }
+  .table { font-size: 13px; }
+  .table thead { display: none; }
+  .table tr { display: grid; padding-block: 10px; border-bottom: 1px solid var(--eg-line); }
+  .table td { display: block; border: 0; padding: 3px 14px; }
+  .table td:first-child { white-space: normal; color: var(--eg-red); }
+  .table td::before { content: attr(data-l) ": "; color: var(--eg-mute); font-weight: 400; }
+}

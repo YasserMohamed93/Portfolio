@@ -1,0 +1,19 @@
+.floor { display: block; width: 100%; height: 100%; }
+.ground { fill: var(--panel); }
+.gridLine { fill: none; stroke: var(--line); stroke-width: 1; opacity: 0.6; }
+.route { fill: none; stroke: var(--line); stroke-width: 3; stroke-linejoin: round; }
+.routeHot { fill: none; stroke: var(--accent); stroke-width: 3; stroke-dasharray: 8 7; stroke-linejoin: round; opacity: 0.8; }
+.rackShadow { fill: var(--ink); opacity: 0.12; }
+.rack { fill: color-mix(in srgb, var(--ink) 88%, var(--panel)); }
+.rackEdge { fill: color-mix(in srgb, var(--ink) 60%, var(--panel)); }
+.bin { stroke: var(--panel); stroke-width: 1.5; opacity: 0.35; }
+.box { fill: #f2c14e; }
+.boxAlt { fill: #7fd1e8; }
+.belt { fill: color-mix(in srgb, var(--ink) 70%, var(--panel)); }
+.beltLine { stroke: var(--panel); stroke-width: 1.5; opacity: 0.3; }
+.station { fill: var(--accent); }
+.stationTop { fill: #fff; opacity: 0.55; }
+.robotShadow { fill: var(--ink); opacity: 0.18; }
+.robotBody { fill: var(--accent); }
+.robotTop { fill: #fff; opacity: 0.85; }
+.robotLight { fill: #f2c14e; }
