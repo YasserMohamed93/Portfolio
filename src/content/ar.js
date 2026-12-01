@@ -25,7 +25,6 @@ const ar = {
     education: "التعليم والشهادات",
     contactTitle: "تواصل معي",
     contactText: "راسلني بالبريد الإلكتروني أو على LinkedIn، أو اطّلع على شيفرتي على GitHub.",
-    emailMe: "راسلني",
     cv: [{ label: "تحميل السيرة الذاتية", file: "/cv/Yasser_Mohamed_CV.pdf", name: "Yasser_Mohamed_CV.pdf" }],
     floorLabel: "رسم لأرضية مستودع فيها رفوف تخزين وروبوتات تنقل القطع إلى خط إنتاج",
   },

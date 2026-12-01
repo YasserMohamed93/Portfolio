@@ -50,8 +50,6 @@
 .contact h2 { margin-bottom: 8px; }
 .email { font-family: var(--display); font-size: clamp(20px, 2.4vw, 28px); font-weight: 500; overflow-wrap: anywhere; }
 .email a { color: var(--bg); text-decoration-color: var(--accent); text-underline-offset: 5px; }
-.lightBtn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
-.lightBtn:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
 .ghostBtn { color: var(--bg); border-color: var(--bg); }
 .ghostBtn:hover { border-color: var(--accent); }
 

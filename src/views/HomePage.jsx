@@ -145,7 +145,6 @@ export function HomePage({ lang }) {
             </p>
           </div>
           <div className={styles.actions}>
-            <a className={`btn ${styles.lightBtn}`} href={`mailto:${site.email}`}>{home.emailMe}</a>
             <a className={`btn ${styles.ghostBtn}`} href={site.links.linkedin}>LinkedIn</a>
             <a className={`btn ${styles.ghostBtn}`} href={site.links.github}>GitHub</a>
             {home.cv.map((cv) => (
