@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CopyEmail } from "@/components/CopyEmail";
 import { RobotFloor } from "@/components/RobotFloor";
 import { filePath, getContent, site } from "@/content";
 import { localPath } from "@/content/languages";
@@ -145,6 +146,7 @@ export function HomePage({ lang }) {
             </p>
           </div>
           <div className={styles.actions}>
+            <CopyEmail className={`btn ${styles.lightBtn}`} email={site.email} label={home.copyEmail} copiedLabel={home.emailCopied} />
             <a className={`btn ${styles.ghostBtn}`} href={site.links.linkedin}>LinkedIn</a>
             <a className={`btn ${styles.ghostBtn}`} href={site.links.github}>GitHub</a>
             {home.cv.map((cv) => (

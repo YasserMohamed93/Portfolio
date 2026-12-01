@@ -24,6 +24,8 @@ const ja = {
     education: "学歴・資格",
     contactTitle: "お問い合わせ",
     contactText: "メールや LinkedIn でご連絡いただくか、GitHub でコードをご覧ください。",
+    copyEmail: "メールアドレスをコピー",
+    emailCopied: "コピーしました",
     cv: [
       { label: "履歴書（PDF）", file: "/cv/Yasser_Mohamed_Rirekisho.pdf", name: "履歴書_ヤーセル.pdf" },
       { label: "職務経歴書（PDF）", file: "/cv/Yasser_Mohamed_Shokumu_Keirekisho.pdf", name: "職務経歴書_ヤーセル.pdf" },
