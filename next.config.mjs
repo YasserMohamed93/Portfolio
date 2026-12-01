@@ -9,6 +9,8 @@ const nextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   reactCompiler: true,
+  // Each language has its own root layout, so the 404 page is its own document (app/global-not-found.jsx).
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;

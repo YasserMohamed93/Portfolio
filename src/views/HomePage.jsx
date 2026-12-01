@@ -1,38 +1,41 @@
 import Link from "next/link";
 import { RobotFloor } from "@/components/RobotFloor";
-import { education, experience, profile, projects, skills, stats } from "@/data/profile";
-import styles from "./page.module.css";
+import { getContent, site } from "@/content";
+import { localPath } from "@/content/languages";
+import styles from "./home.module.css";
 
-export default function Home() {
+export function HomePage({ lang }) {
+  const t = getContent(lang);
+  const { profile, home } = t;
+
   return (
     <>
       <section className={styles.hero}>
         <div className={`wrap ${styles.heroIn}`}>
           <div className={styles.pic}>
-            <RobotFloor />
+            <RobotFloor label={home.floorLabel} />
           </div>
           <div className={styles.intro}>
             <p className={styles.role}>{profile.title}</p>
             <h1 className={styles.name}>{profile.name}</h1>
+            <p className={styles.fullName}>{profile.fullName}</p>
             <p className={styles.tagline}>{profile.tagline}</p>
             <p className={styles.summary}>{profile.summary}</p>
-            <p className={styles.meta}>
-              {profile.location}. Speaks {profile.languages}.
-            </p>
+            <p className={styles.meta}>{profile.about}</p>
             <div className={styles.actions}>
-              <a className="btn solid" href={profile.links.linkedin}>LinkedIn</a>
-              <a className="btn" href={profile.links.github}>GitHub</a>
-              <Link className="btn" href="/#projects">See my projects</Link>
+              <a className="btn solid" href={site.links.linkedin}>LinkedIn</a>
+              <a className="btn" href={site.links.github}>GitHub</a>
+              <Link className="btn" href={localPath(lang, "/#projects")}>{home.seeProjects}</Link>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="band panel" aria-label="In numbers" style={{ paddingBlock: "28px" }}>
+      <section className="band panel" aria-label={home.inNumbers} style={{ paddingBlock: "28px" }}>
         <div className={`wrap ${styles.stats}`}>
-          {stats.map((s) => (
+          {t.stats.map((s) => (
             <div key={s.label}>
-              <strong>{s.value}</strong>
+              <strong dir="ltr">{s.value}</strong>
               <span>{s.label}</span>
             </div>
           ))}
@@ -41,9 +44,9 @@ export default function Home() {
 
       <section id="projects" className="band">
         <div className="wrap">
-          <h2>Projects</h2>
+          <h2>{home.projects}</h2>
           <div className={styles.projects}>
-            {projects.map((p) => (
+            {t.projects.map((p) => (
               <article key={p.name} className={`${styles.card} ${p.slug ? styles.featured : ""}`}>
                 <p className={styles.kind}>{p.kind}</p>
                 <h3>{p.name}</h3>
@@ -54,13 +57,13 @@ export default function Home() {
                   ))}
                 </ul>
                 <ul className="tags">
-                  {p.tags.map((t) => (
-                    <li key={t}>{t}</li>
+                  {p.tags.map((tag) => (
+                    <li key={tag} dir="auto">{tag}</li>
                   ))}
                 </ul>
                 <div className={styles.cardFoot}>
                   {p.link && p.slug && (
-                    <Link className="btn solid" href={p.link.href}>{p.link.label}</Link>
+                    <Link className="btn solid" href={localPath(lang, p.link.href)}>{p.link.label}</Link>
                   )}
                   {p.link && !p.slug && (
                     <a className="btn" href={p.link.href}>{p.link.label}</a>
@@ -75,9 +78,9 @@ export default function Home() {
 
       <section id="experience" className="band panel">
         <div className="wrap">
-          <h2>Experience</h2>
+          <h2>{home.experience}</h2>
           <ol className={styles.timeline}>
-            {experience.map((e) => (
+            {t.experience.map((e) => (
               <li key={e.role}>
                 <p className={styles.when}>{e.when}</p>
                 <div>
@@ -103,23 +106,23 @@ export default function Home() {
 
       <section id="skills" className="band">
         <div className="wrap">
-          <h2>Skills</h2>
+          <h2>{home.skills}</h2>
           <div className={styles.skills}>
-            {skills.map((g) => (
+            {t.skills.map((g) => (
               <div key={g.group} className={styles.skill}>
                 <h3>{g.group}</h3>
                 <ul className="tags">
                   {g.items.map((s) => (
-                    <li key={s}>{s}</li>
+                    <li key={s} dir="auto">{s}</li>
                   ))}
                 </ul>
               </div>
             ))}
           </div>
 
-          <h2 className={styles.eduHead}>Education and certificates</h2>
+          <h2 className={styles.eduHead}>{home.education}</h2>
           <ul className={styles.edu}>
-            {education.map((e) => (
+            {t.education.map((e) => (
               <li key={e.name}>
                 <strong>{e.name}</strong>
                 <span>{e.where}</span>
@@ -132,16 +135,16 @@ export default function Home() {
       <section id="contact" className={`band ${styles.contact}`}>
         <div className={`wrap ${styles.contactIn}`}>
           <div>
-            <h2>Get in touch</h2>
-            <p>Email me, message me on LinkedIn, or look through my code on GitHub.</p>
+            <h2>{home.contactTitle}</h2>
+            <p>{home.contactText}</p>
             <p className={styles.email}>
-              <a href={`mailto:${profile.email}`}>{profile.email}</a>
+              <a href={`mailto:${site.email}`}>{site.email}</a>
             </p>
           </div>
           <div className={styles.actions}>
-            <a className={`btn ${styles.lightBtn}`} href={`mailto:${profile.email}`}>Email me</a>
-            <a className={`btn ${styles.ghostBtn}`} href={profile.links.linkedin}>LinkedIn</a>
-            <a className={`btn ${styles.ghostBtn}`} href={profile.links.github}>GitHub</a>
+            <a className={`btn ${styles.lightBtn}`} href={`mailto:${site.email}`}>{home.emailMe}</a>
+            <a className={`btn ${styles.ghostBtn}`} href={site.links.linkedin}>LinkedIn</a>
+            <a className={`btn ${styles.ghostBtn}`} href={site.links.github}>GitHub</a>
           </div>
         </div>
       </section>

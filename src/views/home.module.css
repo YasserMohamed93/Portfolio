@@ -1,8 +1,11 @@
 .hero { padding-block: clamp(24px, 4vw, 56px); }
 .heroIn { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
-.pic { aspect-ratio: 16 / 10; border-radius: 0 20px 20px 0; overflow: hidden; margin-left: calc(-1 * max(5vw, 16px)); border: 1px solid var(--line); border-left: 0; box-shadow: 0 24px 48px -28px color-mix(in srgb, var(--ink) 50%, transparent); }
+.pic { aspect-ratio: 16 / 10; border-start-end-radius: 20px; border-end-end-radius: 20px; overflow: hidden; margin-inline-start: calc(-1 * max(5vw, 16px)); border: 1px solid var(--line); border-inline-start: 0; box-shadow: 0 24px 48px -28px color-mix(in srgb, var(--ink) 50%, transparent); }
 .role { font-weight: 600; color: var(--accent); margin-bottom: 8px; }
-.name { font-size: clamp(48px, 7vw, 84px); font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+.intro { container-type: inline-size; }
+/* The name stays on one line: its size follows the column's width (about 8.2em wide), up to 84px. */
+.name { font-size: clamp(30px, 11.5cqi, 84px); white-space: nowrap; font-weight: 700; letter-spacing: -0.035em; line-height: 1; }
+.fullName { font-family: var(--display); font-size: clamp(17px, 1.8vw, 21px); font-weight: 500; color: var(--mute); margin: 12px 0 0; }
 .tagline { font-size: clamp(19px, 1.9vw, 22px); font-family: var(--display); font-weight: 500; margin-top: 18px; max-width: 34ch; }
 .summary { color: var(--mute); }
 .meta { font-size: 15px; color: var(--mute); }
@@ -18,7 +21,7 @@
 .card p { margin: 0; }
 .featured { border: 2px solid var(--accent); }
 .kind { font-size: 14px; color: var(--mute); font-weight: 600; }
-.points { margin: 0; padding-left: 20px; font-size: 15px; }
+.points { margin: 0; padding-inline-start: 20px; font-size: 15px; }
 .points li { margin-bottom: 4px; }
 .points li::marker { color: var(--accent); }
 .cardFoot { margin-top: auto; padding-top: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -55,7 +58,7 @@
 @media (max-width: 900px) {
   .heroIn { grid-template-columns: 1fr; }
   .intro { order: -1; }
-  .pic { margin-left: calc(-1 * max(5vw, 16px)); margin-right: calc(-1 * max(5vw, 16px)); border-radius: 0; border-inline: 0; aspect-ratio: 16 / 9; }
+  .pic { margin-inline: calc(-1 * max(5vw, 16px)); border-radius: 0; border-inline: 0; aspect-ratio: 16 / 9; }
   .projects, .edu { grid-template-columns: 1fr; }
   .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }

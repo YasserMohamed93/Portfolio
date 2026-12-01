@@ -43,11 +43,11 @@ const STATIONS = [110, 250, 390, 530];
 // Which rack slots hold a container: fixed, so server and browser draw the same picture.
 const FILLED = [1, 0, 1, 1, 0, 1, 1, 1, 0, 1, 0, 1];
 
-export function RobotFloor() {
+export function RobotFloor({ label }) {
   const still = useReducedMotion();
 
   return (
-    <svg className={styles.floor} viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Drawing of a warehouse floor with storage racks and robots carrying parts to a production line">
+    <svg className={styles.floor} viewBox="0 0 640 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label={label}>
       <defs>
         <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
           <path d="M20 0 H0 V20" className={styles.gridLine} />

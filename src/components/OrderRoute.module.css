@@ -1,6 +1,6 @@
 .fig { position: relative; }
 .fig svg { display: block; }
-.fig text { paint-order: stroke; stroke: var(--eg-panel); stroke-width: 4px; font-family: var(--font-text), Inter, sans-serif; }
+.fig text { paint-order: stroke; stroke: var(--eg-panel); stroke-width: 4px; font-family: var(--text); }
 .main { stroke: var(--eg-red); stroke-width: 6; stroke-linecap: round; }
 .branch { fill: none; stroke: var(--eg-mute); stroke-width: 2; stroke-dasharray: 6 6; }
 .st { fill: var(--eg-red); }
