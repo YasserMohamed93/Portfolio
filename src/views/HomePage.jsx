@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { RobotFloor } from "@/components/RobotFloor";
-import { getContent, site } from "@/content";
+import { filePath, getContent, site } from "@/content";
 import { localPath } from "@/content/languages";
 import styles from "./home.module.css";
 
@@ -25,6 +25,9 @@ export function HomePage({ lang }) {
             <div className={styles.actions}>
               <a className="btn solid" href={site.links.linkedin}>LinkedIn</a>
               <a className="btn" href={site.links.github}>GitHub</a>
+              {home.cv.map((cv) => (
+                <a key={cv.file} className="btn" href={filePath(cv.file)} download={cv.name}>{cv.label}</a>
+              ))}
               <Link className="btn" href={localPath(lang, "/#projects")}>{home.seeProjects}</Link>
             </div>
           </div>
@@ -145,6 +148,9 @@ export function HomePage({ lang }) {
             <a className={`btn ${styles.lightBtn}`} href={`mailto:${site.email}`}>{home.emailMe}</a>
             <a className={`btn ${styles.ghostBtn}`} href={site.links.linkedin}>LinkedIn</a>
             <a className={`btn ${styles.ghostBtn}`} href={site.links.github}>GitHub</a>
+            {home.cv.map((cv) => (
+              <a key={cv.file} className={`btn ${styles.ghostBtn}`} href={filePath(cv.file)} download={cv.name}>{cv.label}</a>
+            ))}
           </div>
         </div>
       </section>

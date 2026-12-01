@@ -26,6 +26,8 @@ const en = {
     contactTitle: "Get in touch",
     contactText: "Email me, message me on LinkedIn, or look through my code on GitHub.",
     emailMe: "Email me",
+    // CV files in public/cv/. Arabic shows the English CV; Japanese shows its own two.
+    cv: [{ label: "Download CV", file: "/cv/Yasser_Mohamed_CV.pdf", name: "Yasser_Mohamed_CV.pdf" }],
     floorLabel: "Drawing of a warehouse floor with storage racks and robots carrying parts to a production line",
   },
 

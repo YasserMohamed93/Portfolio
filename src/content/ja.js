@@ -25,6 +25,10 @@ const ja = {
     contactTitle: "お問い合わせ",
     contactText: "メールや LinkedIn でご連絡いただくか、GitHub でコードをご覧ください。",
     emailMe: "メールを送る",
+    cv: [
+      { label: "履歴書（PDF）", file: "/cv/Yasser_Mohamed_Rirekisho.pdf", name: "履歴書_ヤーセル.pdf" },
+      { label: "職務経歴書（PDF）", file: "/cv/Yasser_Mohamed_Shokumu_Keirekisho.pdf", name: "職務経歴書_ヤーセル.pdf" },
+    ],
     floorLabel: "保管ラックと、生産ラインへ部品を運ぶロボットがある倉庫フロアの図",
   },
 

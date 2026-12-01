@@ -13,6 +13,11 @@ export const site = {
   },
 };
 
+// A file in public/, with the sub-folder the site is served from (if any) in front.
+export function filePath(path) {
+  return `${process.env.PAGES_BASE_PATH || ""}${path}`;
+}
+
 const content = { en, ar, ja };
 
 export function getContent(lang) {

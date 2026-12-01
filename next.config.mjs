@@ -6,6 +6,8 @@ const basePath = process.env.PAGES_BASE_PATH || "";
 const nextConfig = {
   output: "export",
   basePath,
+  // Plain <a> links to files in public/ don't get basePath added, so they read it from here.
+  env: { PAGES_BASE_PATH: basePath },
   trailingSlash: true,
   images: { unoptimized: true },
   reactCompiler: true,
